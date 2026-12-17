@@ -5,7 +5,7 @@ Simular e analisar comportamentos suspeitos em rede local — especificamente um
 
 ## 2. Ferramentas Utilizadas
 * **Wireshark:** Captura e inspeção profunda de pacotes.
-* **Nmap / Terminal:** Simulação de varredura de portas TCP.
+* **Python (`socket`):** Script autoral desenvolvido para simular a varredura de portas TCP (`port_scan.py`).
 * **Protocolos analisados:** TCP, HTTP, DNS.
 
 ## 3. Cenário 1: Detecção de Port Scan (TCP SYN)
